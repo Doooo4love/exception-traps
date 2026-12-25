@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "exception-traps"
+version = "0.1.0"
+description = "Scan Python for exception handling that swallows errors or hides the real cause"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[project.scripts]
+exception-traps = "exception_traps.cli:main"
+
+[tool.setuptools]
+packages = ["exception_traps"]
